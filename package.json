@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/aga-github/task-19.3#readme",
   "dependencies": {
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
